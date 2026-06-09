@@ -1,0 +1,6 @@
+{
+  "name": "RhythmFlow Music Player",
+  "description": "A modern web-based music player with search, artist profiles, full audio/video controls, and an intelligent recommendation engine powered by server-side Gemini AI based on user listening history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
